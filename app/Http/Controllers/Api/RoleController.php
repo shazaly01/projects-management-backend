@@ -104,6 +104,13 @@ class RoleController extends Controller
             'payment' => 'المدفوعات',
             'document' => 'المستندات',
             'backup' => 'النسخ الاحتياطي',
+
+            'party' => 'العملاء والجهات',
+            'transaction' => 'المعاملات المالية',
+            'expense_category' => 'بنود المصروفات',
+            'expenses' => 'المصروفات', // In case you have 'expenses' group
+            'revenues' => 'الإيرادات', // In case you have 'revenues' group
+            'reports' => 'التقارير',   // In case you have 'reports' group
         ];
 
         $actionTranslations = [
